@@ -382,6 +382,19 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
 @media(max-width:620px){.newProduct{margin-left:auto}.saved{margin-left:0}.search{flex:initial}.headInner{gap:0 7px}.logo{width:min(37vw,150px)}}
 @media(max-width:375px){.logo{width:32vw}.headInner{gap:0 4px}.saved b{padding:3px}.newProduct{padding:6px}}
 
+
+.panel.copyMenu{width:min(94vw,520px)}
+.copyMenu .target small{display:block;font-size:13px;color:var(--dim);margin-top:4px}
+.skuRow{display:flex;align-items:center;justify-content:flex-start;width:100%;border-radius:10px;color:var(--forest);background:var(--mint);gap:12px;padding:12px;margin-bottom:6px}
+.skuRow strong{font:600 16px ui-monospace,monospace;margin-right:auto;overflow-wrap:anywhere}
+.skuRow.empty{color:var(--dim);background:var(--paper)}
+.copyStatus{font-size:12px;margin-left:auto;color:var(--forest)}
+.dataRows{border-top:1px solid var(--line);margin:5px 0}
+.fieldCopy{width:100%;display:grid;grid-template-columns:minmax(78px,29%) minmax(0,1fr) 16px;gap:8px;align-items:center;padding:10px 12px;font-size:13px;text-align:left;border-bottom:1px solid var(--line);line-height:1.45;overflow-wrap:anywhere}
+.fieldCopy small{color:var(--dim);font-size:12px}
+.fieldCopy svg{color:var(--forest)}
+.fieldCopy:hover,.skuRow:hover{background:#e6f3e8}
+
 </style>
 </head>
 <body>
@@ -449,7 +462,13 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             47,
             47
-          ]
+          ],
+          "skuByColor": {
+            "Pacific Blue": "RRSB",
+            "Ginger": "RRSGIN",
+            "Sage Green": "RRSGT",
+            "Classic Ivory": "RRSI"
+          }
         }
       ],
       "ru": "Детские пелёнки из органического хлопка",
@@ -522,7 +541,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             70,
             90
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OHBTI",
+            "Crisp White": "OHBTW",
+            "Pacific Blue": "OHBTB"
+          }
         },
         {
           "label": "Full/Queen",
@@ -533,7 +557,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             92,
             92
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OHBQI",
+            "Crisp White": "OHBQW",
+            "Pacific Blue": "OHBQB"
+          }
         },
         {
           "label": "King/Cal King",
@@ -546,7 +575,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             110,
             98
           ],
-          "enNote": "The selector calls this King/Cal King. The specifications call it King/Super King."
+          "enNote": "The selector calls this King/Cal King. The specifications call it King/Super King.",
+          "skuByColor": {
+            "Classic Ivory": "OHBKI",
+            "Crisp White": "OHBKW",
+            "Pacific Blue": "OHBKB"
+          }
         }
       ],
       "ru": "Жаккардовое покрывало «Соты» из органического хлопка",
@@ -625,7 +659,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             30
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POTDCI",
+            "Crisp White": "POTDCW"
+          }
         },
         {
           "label": "Full/Queen",
@@ -646,7 +684,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             30
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POQDCI",
+            "Crisp White": "POQDCW"
+          }
         },
         {
           "label": "King",
@@ -667,7 +709,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             36
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POKDCI",
+            "Crisp White": "POKDCW"
+          }
         },
         {
           "label": "Super King",
@@ -688,7 +734,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             36
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POSKDCI",
+            "Crisp White": "POSKDCW"
+          }
         }
       ],
       "ru": "Комплект с пододеяльником из органического перкаля",
@@ -759,7 +809,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POQPCI",
+            "Crisp White": "POQPCW"
+          }
         },
         {
           "label": "King",
@@ -773,7 +827,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POKPCI",
+            "Crisp White": "POKPCW"
+          }
         }
       ],
       "ru": "Две наволочки из органического перкаля",
@@ -879,7 +937,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POTSSI",
+            "Crisp White": "POTSSW"
+          }
         },
         {
           "label": "Twin XL",
@@ -916,7 +978,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POTXSSI",
+            "Crisp White": "POTXSSW"
+          }
         },
         {
           "label": "Full",
@@ -953,7 +1019,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POFSSI",
+            "Crisp White": "POFSSW"
+          }
         },
         {
           "label": "Queen",
@@ -990,7 +1060,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POQSSI",
+            "Crisp White": "POQSSW"
+          }
         },
         {
           "label": "King",
@@ -1027,7 +1101,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POKSSI",
+            "Crisp White": "POKSSW"
+          }
         },
         {
           "label": "Split King",
@@ -1064,7 +1142,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POSKSSI",
+            "Crisp White": "POSKSSW"
+          }
         },
         {
           "label": "Cal King",
@@ -1101,7 +1183,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POCKSSI",
+            "Crisp White": "POCKSSW"
+          }
         },
         {
           "label": "Split Cal King",
@@ -1138,7 +1224,11 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "POSCKSSI",
+            "Crisp White": "POSCKSSW"
+          }
         }
       ],
       "ru": "Комплект простыней из органического перкаля",
@@ -1230,7 +1320,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             28,
             52
           ],
-          "photo": 2
+          "photo": 2,
+          "sku": "OZPC"
         },
         {
           "label": "Twin",
@@ -1276,7 +1367,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             38,
             75
-          ]
+          ],
+          "sku": "OZPT10"
         },
         {
           "label": "Twin",
@@ -1299,7 +1391,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             38,
             75
-          ]
+          ],
+          "sku": "OZPT14"
         },
         {
           "label": "Twin XL",
@@ -1345,7 +1438,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             38,
             80
-          ]
+          ],
+          "sku": "OZPTX10"
         },
         {
           "label": "Twin XL",
@@ -1368,7 +1462,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             38,
             80
-          ]
+          ],
+          "sku": "OZPTX14"
         },
         {
           "label": "Full",
@@ -1414,7 +1509,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             53,
             75
-          ]
+          ],
+          "sku": "OZPF10"
         },
         {
           "label": "Full",
@@ -1437,7 +1533,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             53,
             75
-          ]
+          ],
+          "sku": "OZPF14"
         },
         {
           "label": "Queen",
@@ -1483,7 +1580,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "OZPQ10"
         },
         {
           "label": "Queen",
@@ -1506,7 +1604,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "OZPQ14"
         },
         {
           "label": "King",
@@ -1552,7 +1651,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "OZPK10"
         },
         {
           "label": "King",
@@ -1575,7 +1675,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "OZPK14"
         },
         {
           "label": "Cal King",
@@ -1621,7 +1722,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "OZPCK10"
         },
         {
           "label": "Cal King",
@@ -1644,7 +1746,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "OZPCK14"
         },
         {
           "label": "Split Cal King",
@@ -1690,7 +1793,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             36,
             84
-          ]
+          ],
+          "sku": "OZPSCK10"
         },
         {
           "label": "Split Cal King",
@@ -1713,7 +1817,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             36,
             84
-          ]
+          ],
+          "sku": "OZPSCK14"
         }
       ],
       "ru": "Водонепроницаемый чехол на матрас с молнией",
@@ -1780,7 +1885,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             2.5,
             4
           ],
-          "enNote": "Length × width × height"
+          "enNote": "Length × width × height",
+          "sku": "CCS"
         },
         {
           "label": "Medium",
@@ -1795,7 +1901,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             5,
             10
           ],
-          "enNote": "Length × width × height"
+          "enNote": "Length × width × height",
+          "sku": "CCM"
         },
         {
           "label": "Large",
@@ -1810,7 +1917,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             8,
             17
           ],
-          "enNote": "Length × width × height"
+          "enNote": "Length × width × height",
+          "sku": "CCL"
         }
       ],
       "ru": "Декоративная овечка Merino CoCo",
@@ -1906,7 +2014,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Sand": "BSSTS",
+            "Dove Grey": "BSSTDG",
+            "Sage Green": "BSSTGR"
+          }
         },
         {
           "label": "Twin XL",
@@ -1942,7 +2055,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Sand": "BSSTXS",
+            "Dove Grey": "BSSTXDG",
+            "Sage Green": "BSSTXGR"
+          }
         },
         {
           "label": "Full",
@@ -1978,7 +2096,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Sand": "BSSFS",
+            "Dove Grey": "BSSFDG",
+            "Sage Green": "BSSFGR"
+          }
         },
         {
           "label": "Queen",
@@ -2014,7 +2137,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Sand": "BSSQS",
+            "Dove Grey": "BSSQDG",
+            "Sage Green": "BSSQGR"
+          }
         },
         {
           "label": "King",
@@ -2050,7 +2178,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Sand": "BSSKS",
+            "Dove Grey": "BSSKDG",
+            "Sage Green": "BSSKGR"
+          }
         },
         {
           "label": "Cal King",
@@ -2086,7 +2219,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Sand": "BSSCKS",
+            "Dove Grey": "BSSCKDG",
+            "Sage Green": "BSSCKGR"
+          }
         }
       ],
       "ru": "Комплект простыней myBamboo",
@@ -2154,7 +2292,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             35,
             53
           ],
-          "photo": 1
+          "photo": 1,
+          "sku": "WCC"
         },
         {
           "label": "Twin",
@@ -2165,7 +2304,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             68,
             86
-          ]
+          ],
+          "sku": "WTC"
         },
         {
           "label": "Full/Queen",
@@ -2176,7 +2316,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             90,
             90
-          ]
+          ],
+          "sku": "WQC"
         },
         {
           "label": "King",
@@ -2187,7 +2328,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             102,
             90
-          ]
+          ],
+          "sku": "WKC"
         },
         {
           "label": "Super King",
@@ -2198,7 +2340,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             110,
             98
-          ]
+          ],
+          "sku": "WSKC"
         }
       ],
       "ru": "Шерстяное одеяло myComforter®",
@@ -2385,7 +2528,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             28,
             52
-          ]
+          ],
+          "sku": "MDPC"
         },
         {
           "label": "Twin",
@@ -2401,7 +2545,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             76
-          ]
+          ],
+          "sku": "MDPT"
         },
         {
           "label": "Twin XL",
@@ -2417,7 +2562,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "MDPTX"
         },
         {
           "label": "Full",
@@ -2433,7 +2579,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             76
-          ]
+          ],
+          "sku": "MDPF"
         },
         {
           "label": "Queen",
@@ -2449,7 +2596,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "MDPQ"
         },
         {
           "label": "King",
@@ -2465,7 +2613,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "MDPK"
         },
         {
           "label": "Cal King",
@@ -2481,7 +2630,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "MDPCK"
         }
       ],
       "ru": "Двусторонний наматрасник myDual Pad®",
@@ -2549,7 +2699,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "DSPS"
         },
         {
           "label": "Queen",
@@ -2560,7 +2711,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "DSPQ"
         }
       ],
       "ru": "Контурная подушка myDual®",
@@ -2626,7 +2778,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "MLPS"
         },
         {
           "label": "Queen",
@@ -2637,7 +2790,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "MLPQ"
         },
         {
           "label": "King",
@@ -2649,7 +2803,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             20,
             36
           ],
-          "photo": 5
+          "photo": 5,
+          "sku": "MLPK"
         }
       ],
       "ru": "Латексная подушка myLatex®",
@@ -2713,7 +2868,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "SPLS"
         },
         {
           "label": "Queen",
@@ -2724,7 +2880,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "SPLQ"
         }
       ],
       "ru": "Подушка для сна на боку myLatex®",
@@ -2880,7 +3037,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             35,
             53
           ],
-          "photo": 2
+          "photo": 2,
+          "sku": "OCCI"
         },
         {
           "label": "Twin",
@@ -2891,7 +3049,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             68,
             86
-          ]
+          ],
+          "sku": "OTCI"
         },
         {
           "label": "Full/Queen",
@@ -2902,7 +3061,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             90,
             90
-          ]
+          ],
+          "sku": "OQCI"
         },
         {
           "label": "King",
@@ -2913,7 +3073,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             102,
             90
-          ]
+          ],
+          "sku": "OKCI"
         },
         {
           "label": "Super King",
@@ -2924,7 +3085,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             110,
             98
-          ]
+          ],
+          "sku": "OSKCI"
         }
       ],
       "ru": "Одеяло из мериносовой шерсти myMerino®",
@@ -3042,7 +3204,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             110,
             98
-          ]
+          ],
+          "sku": "OSKCL"
         }
       ],
       "ru": "Лёгкое одеяло myMerino® Light",
@@ -3106,7 +3269,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "OSP"
         },
         {
           "label": "Queen",
@@ -3117,7 +3281,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "OQP"
         }
       ],
       "ru": "Подушка из мериносовой шерсти myMerino®",
@@ -3190,7 +3355,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             76
-          ]
+          ],
+          "sku": "OTMP"
         },
         {
           "label": "Twin XL",
@@ -3206,7 +3372,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "OTXMP"
         },
         {
           "label": "Full",
@@ -3222,7 +3389,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             76
-          ]
+          ],
+          "sku": "OFMP"
         },
         {
           "label": "Queen",
@@ -3238,7 +3406,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "OQMP"
         },
         {
           "label": "King",
@@ -3254,7 +3423,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "OKMP"
         },
         {
           "label": "Cal King",
@@ -3270,7 +3440,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "OCKMP"
         }
       ],
       "ru": "Топпер из мериносовой шерсти myMerino®",
@@ -3346,7 +3517,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             28,
             52
-          ]
+          ],
+          "sku": "WCMP"
         },
         {
           "label": "Twin",
@@ -3362,7 +3534,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             76
-          ]
+          ],
+          "sku": "WTMP"
         },
         {
           "label": "Twin XL",
@@ -3378,7 +3551,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "WTXMP"
         },
         {
           "label": "Full",
@@ -3394,7 +3568,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             76
-          ]
+          ],
+          "sku": "WFMP"
         },
         {
           "label": "Queen",
@@ -3410,7 +3585,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "WQMP"
         },
         {
           "label": "King",
@@ -3426,7 +3602,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "WKMP"
         },
         {
           "label": "Cal King",
@@ -3442,7 +3619,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "WCKMP"
         }
       ],
       "ru": "Шерстяной наматрасник myPad®",
@@ -3524,7 +3702,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             28,
             52
           ],
-          "photo": 4
+          "photo": 4,
+          "sku": "MPC"
         },
         {
           "label": "Twin",
@@ -3542,7 +3721,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             40,
             77
-          ]
+          ],
+          "sku": "MPT"
         },
         {
           "label": "Twin XL",
@@ -3578,7 +3758,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             55,
             77
-          ]
+          ],
+          "sku": "MPF"
         },
         {
           "label": "Queen",
@@ -3596,7 +3777,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             61,
             81
-          ]
+          ],
+          "sku": "MPQ"
         },
         {
           "label": "King",
@@ -3614,7 +3796,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             77,
             81
-          ]
+          ],
+          "sku": "MPK"
         },
         {
           "label": "Cal King",
@@ -3632,7 +3815,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             73,
             85
-          ]
+          ],
+          "sku": "MPCK"
         },
         {
           "label": "Split Cal King",
@@ -3650,7 +3834,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             37,
             84
-          ]
+          ],
+          "sku": "MPSCK"
         },
         {
           "label": "Split Head Queen",
@@ -3671,7 +3856,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             61,
             81
           ],
-          "photo": 2
+          "photo": 2,
+          "sku": "SPLMPQ"
         },
         {
           "label": "Split Head King",
@@ -3692,7 +3878,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             77,
             81
           ],
-          "photo": 2
+          "photo": 2,
+          "sku": "SPLMPK"
         },
         {
           "label": "Split Head Cal King",
@@ -3715,7 +3902,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             85
           ],
           "enNote": "The store lists 185 cm for Split Head and 186 cm for Cal King. Both are marked 73″.",
-          "photo": 2
+          "photo": 2,
+          "sku": "SPLMPCK"
         }
       ],
       "ru": "Защитный наматрасник myProtector®",
@@ -3806,7 +3994,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "sku": "MSSTN"
         },
         {
           "label": "Twin XL",
@@ -3841,7 +4030,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "sku": "MSSTXN"
         },
         {
           "label": "Full",
@@ -3876,7 +4066,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "sku": "MSSFN"
         },
         {
           "label": "Queen",
@@ -3911,7 +4102,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "sku": "MSSQN"
         },
         {
           "label": "King",
@@ -3948,7 +4140,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "sku": "MSSKN"
         },
         {
           "label": "Cal King",
@@ -3983,7 +4176,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "sku": "MSSCKN"
         }
       ],
       "ru": "Комплект простыней mySheet Set®",
@@ -4055,7 +4249,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             28,
             52
           ],
-          "photo": 1
+          "photo": 1,
+          "sku": "WCMT"
         },
         {
           "label": "Twin",
@@ -4071,7 +4266,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             76
-          ]
+          ],
+          "sku": "WTMT"
         },
         {
           "label": "Twin XL",
@@ -4087,7 +4283,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "WTXMT"
         },
         {
           "label": "Full",
@@ -4103,7 +4300,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             76
-          ]
+          ],
+          "sku": "WFMT"
         },
         {
           "label": "Queen",
@@ -4119,7 +4317,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "WQMT"
         },
         {
           "label": "King",
@@ -4135,7 +4334,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "WKMT"
         },
         {
           "label": "Cal King",
@@ -4151,7 +4351,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "WCKMT"
         }
       ],
       "ru": "Шерстяной топпер myTopper®",
@@ -4219,7 +4420,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "cradleIn": [
             6,
             9
-          ]
+          ],
+          "sku": "MYTP"
         }
       ],
       "ru": "Подушка с поддержкой шеи myTraining™",
@@ -4371,7 +4573,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "WSP"
         },
         {
           "label": "Queen",
@@ -4382,7 +4585,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "WQP"
         },
         {
           "label": "King",
@@ -4393,7 +4597,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             36
-          ]
+          ],
+          "sku": "WKP"
         }
       ],
       "ru": "Шерстяная подушка myWool®",
@@ -4461,7 +4666,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             76
-          ]
+          ],
+          "sku": "MWLTT"
         },
         {
           "label": "Twin XL",
@@ -4477,7 +4683,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "MWLTTX"
         },
         {
           "label": "Full",
@@ -4493,7 +4700,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             76
-          ]
+          ],
+          "sku": "MWLTF"
         },
         {
           "label": "Queen",
@@ -4509,7 +4717,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "MWLTQ"
         },
         {
           "label": "King",
@@ -4525,7 +4734,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "MWLTK"
         },
         {
           "label": "Cal King",
@@ -4541,7 +4751,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "MWLTCK"
         }
       ],
       "ru": "Топпер из шерсти и латекса myWoolly®",
@@ -4606,7 +4817,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "MWPS"
         },
         {
           "label": "Queen",
@@ -4617,7 +4829,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "MWPQ"
         },
         {
           "label": "King",
@@ -4629,7 +4842,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             20,
             36
           ],
-          "photo": 5
+          "photo": 5,
+          "sku": "MWPK"
         }
       ],
       "ru": "Шерстяная подушка myWoolly®",
@@ -4782,7 +4996,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             26
-          ]
+          ],
+          "sku": "SPS"
         },
         {
           "label": "Queen",
@@ -4793,7 +5008,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "SPQ"
         }
       ],
       "ru": "Подушка для сна на боку myWoolly®",
@@ -4979,7 +5195,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             20,
             30
           ],
-          "pile": 0.5
+          "pile": 0.5,
+          "sku": "OBMW"
         }
       ],
       "ru": "Коврик для ванной из органического хлопка",
@@ -5067,7 +5284,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             75
-          ]
+          ],
+          "sku": "OTFS"
         },
         {
           "label": "Twin XL",
@@ -5085,7 +5303,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "OTXFS"
         },
         {
           "label": "Full",
@@ -5103,7 +5322,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             75
-          ]
+          ],
+          "sku": "OFFS"
         },
         {
           "label": "Queen",
@@ -5121,7 +5341,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "OQFS"
         },
         {
           "label": "King",
@@ -5139,7 +5360,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "OKFS"
         },
         {
           "label": "Cal King",
@@ -5157,7 +5379,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "OCKFS"
         },
         {
           "label": "Split Head Queen",
@@ -5177,7 +5400,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "SPLOQFS"
         },
         {
           "label": "Split Head King",
@@ -5197,7 +5421,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "SPLOKFS"
         },
         {
           "label": "Split Head Cal King",
@@ -5217,7 +5442,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "SPLOCKFS"
         }
       ],
       "ru": "Натяжная простыня из органического сатина",
@@ -5289,7 +5515,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             28,
             52
           ],
-          "photo": 2
+          "photo": 2,
+          "sku": "OCPC"
         },
         {
           "label": "Twin",
@@ -5307,7 +5534,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             38,
             76
           ],
-          "enNote": "Check the published width. The store shows both 38 in and 99 cm. The conversion of 38 in is 96.52 cm."
+          "enNote": "Check the published width. The store shows both 38 in and 99 cm. The conversion of 38 in is 96.52 cm.",
+          "sku": "OCPT"
         },
         {
           "label": "Twin XL",
@@ -5323,7 +5551,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             39,
             81
-          ]
+          ],
+          "sku": "OCPTX"
         },
         {
           "label": "Full",
@@ -5339,7 +5568,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             54,
             76
-          ]
+          ],
+          "sku": "OCPF"
         },
         {
           "label": "Queen",
@@ -5355,7 +5585,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             60,
             80
-          ]
+          ],
+          "sku": "OCPQ"
         },
         {
           "label": "King",
@@ -5371,7 +5602,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             76,
             80
-          ]
+          ],
+          "sku": "OCPK"
         },
         {
           "label": "Cal King",
@@ -5387,7 +5619,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             72,
             84
-          ]
+          ],
+          "sku": "OCPCK"
         },
         {
           "label": "Split Cal King",
@@ -5403,7 +5636,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             37,
             84
-          ]
+          ],
+          "sku": "OCPSCK"
         }
       ],
       "ru": "Водонепроницаемый наматрасник из органического хлопка",
@@ -5476,7 +5710,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             70,
             90
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OMBTI",
+            "Crisp White": "OMBTW",
+            "Pacific Blue": "OMBTB"
+          }
         },
         {
           "label": "Full/Queen",
@@ -5487,7 +5726,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             92,
             92
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OMBQI",
+            "Crisp White": "OMBQW",
+            "Pacific Blue": "OMBQB"
+          }
         },
         {
           "label": "King/Cal King",
@@ -5498,7 +5742,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             110,
             98
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OMBKI",
+            "Crisp White": "OMBKW",
+            "Pacific Blue": "OMBKB"
+          }
         }
       ],
       "ru": "Муслиновое покрывало из органического хлопка",
@@ -5633,7 +5882,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             12,
             12
-          ]
+          ],
+          "sku": "OWTW"
         },
         {
           "label": "Hand Towel",
@@ -5644,7 +5894,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             30
-          ]
+          ],
+          "sku": "OHTW"
         },
         {
           "label": "Bath Towel",
@@ -5655,7 +5906,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             30,
             55
-          ]
+          ],
+          "sku": "OBTW"
         },
         {
           "label": "Bath Sheet",
@@ -5666,7 +5918,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             35,
             70
-          ]
+          ],
+          "sku": "OBSW"
         },
         {
           "label": "4 Washcloth Set",
@@ -5678,7 +5931,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             12,
             12
-          ]
+          ],
+          "sku": "OWTW4"
         },
         {
           "label": "4 Bath Towel Set",
@@ -5690,7 +5944,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             30,
             55
-          ]
+          ],
+          "sku": "OBTW4"
         },
         {
           "label": "4-Bath Sheet Set",
@@ -5702,7 +5957,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             35,
             70
-          ]
+          ],
+          "sku": "OBSW4"
         },
         {
           "label": "6 Piece Bath Towel Set",
@@ -5715,7 +5971,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             30,
             55
           ],
-          "enNote": "Six-piece set. Dimensions refer to the largest towel."
+          "enNote": "Six-piece set. Dimensions refer to the largest towel.",
+          "sku": "OBTS6"
         },
         {
           "label": "6 Piece Bath Sheet Set",
@@ -5728,7 +5985,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
             35,
             70
           ],
-          "enNote": "Six-piece set. Dimensions refer to the largest towel."
+          "enNote": "Six-piece set. Dimensions refer to the largest towel.",
+          "sku": "OBSS6"
         }
       ],
       "ru": "Махровые полотенца из органического хлопка",
@@ -5794,7 +6052,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             32
-          ]
+          ],
+          "sku": "OQZP"
         },
         {
           "label": "King",
@@ -5806,7 +6065,8 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             40
-          ]
+          ],
+          "sku": "OKZP"
         }
       ],
       "ru": "Два водонепроницаемых чехла на подушку",
@@ -5882,7 +6142,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             30
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OTDCI",
+            "Midnight Grey": "OTDCG",
+            "Crisp White": "OTDCW"
+          }
         },
         {
           "label": "Full/Queen",
@@ -5903,7 +6168,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             30
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OQDCI",
+            "Midnight Grey": "OQDCG",
+            "Crisp White": "OQDCW"
+          }
         },
         {
           "label": "King",
@@ -5924,7 +6194,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             36
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OKDCI",
+            "Midnight Grey": "OKDCG",
+            "Crisp White": "OKDCW"
+          }
         },
         {
           "label": "Super King",
@@ -5945,7 +6220,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             36
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OSKDCI",
+            "Midnight Grey": "OSKDCG",
+            "Crisp White": "OSKDCW"
+          }
         }
       ],
       "ru": "Комплект с пододеяльником из органического сатина",
@@ -6021,7 +6301,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OQPCI",
+            "Midnight Grey": "OQPCG",
+            "Crisp White": "OQPCW"
+          }
         },
         {
           "label": "King",
@@ -6035,7 +6320,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "inchPair": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OKPCI",
+            "Midnight Grey": "OKPCG",
+            "Crisp White": "OKPCW"
+          }
         }
       ],
       "ru": "Две наволочки из органического сатина",
@@ -6146,7 +6436,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OTSSI",
+            "Midnight Grey": "OTSSG",
+            "Crisp White": "OTSSW"
+          }
         },
         {
           "label": "Twin XL",
@@ -6183,7 +6478,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OTXSSI",
+            "Midnight Grey": "OTXSSG",
+            "Crisp White": "OTXSSW"
+          }
         },
         {
           "label": "Full",
@@ -6220,7 +6520,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OFSSI",
+            "Midnight Grey": "OFSSG",
+            "Crisp White": "OFSSW"
+          }
         },
         {
           "label": "Queen",
@@ -6257,7 +6562,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             32
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OQSSI",
+            "Midnight Grey": "OQSSG",
+            "Crisp White": "OQSSW"
+          }
         },
         {
           "label": "King",
@@ -6294,7 +6604,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OKSSI",
+            "Midnight Grey": "OKSSG",
+            "Crisp White": "OKSSW"
+          }
         },
         {
           "label": "Cal King",
@@ -6331,7 +6646,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OCKSSI",
+            "Midnight Grey": "OCKSSG",
+            "Crisp White": "OCKSSW"
+          }
         },
         {
           "label": "Split King",
@@ -6368,7 +6688,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OSKSSI",
+            "Midnight Grey": "OSKSSG",
+            "Crisp White": "OSKSSW"
+          }
         },
         {
           "label": "Split Cal King",
@@ -6405,7 +6730,12 @@ details[open] summary svg:last-child{transform:rotate(180deg)}
           "caseIn": [
             20,
             40
-          ]
+          ],
+          "skuByColor": {
+            "Classic Ivory": "OSCKSSI",
+            "Midnight Grey": "OSCKSSG",
+            "Crisp White": "OSCKSSW"
+          }
         },
         {
           "label": "Split Head Queen",
@@ -7013,13 +7343,13 @@ function relatedPanel(p){
  }).join(''):'<p>'+tr('Add related products in Edit.','Добавьте связи через редактирование.')+'</p>')+'</div></details>'
 }
 function toolsRow(p,i){
- const copy=tr('Copy','Скопировать'),edit=tr('Edit','Изменить')
+ const copy=tr('Product data','Данные товара'),edit=tr('Edit','Изменить')
  return '<div class=tools>'+control('copy',p,i,copy,icon('copy',16)+copy+icon('down',13))+
  control('edit',p,i,edit,icon('edit',16)+edit)+edited(p)+'</div>'
 }
 function shortcuts(p,i){
  return '<div class=miniTools>'+control('material',p,i,tr('Copy material','Скопировать материал'),icon('copy',14)+tr('Material','Материал'))+
- control('copy',p,i,tr('Copy parameters','Скопировать параметры'),tr('Specs','Параметры')+icon('down',13))+
+ control('copy',p,i,tr('Product data','Данные товара'),tr('Product data','Данные товара')+icon('down',13))+
  control('edit',p,i,tr('Edit product','Редактировать карточку'),icon('edit',16),'smallButton')+'</div>'+relatedPanel(p)
 }
 const photoFilename=(p,i)=>p.id+'-'+String(i+1).padStart(2,'0')+'.'+p.media[i].split('.').at(-1)
@@ -7039,28 +7369,37 @@ tool.addEventListener('click',e=>{
  const rect=tool.getBoundingClientRect()
  if(e.target===tool&&(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom))closeTool()
 })
+function variantColor(p,i){
+ const r=p.sizes[i],cs=r.shades||p.colors
+ return (selected===p&&index===i&&cs.includes(colorName)?colorName:cs.find(c=>p.colorImages[c]===coverFor(p,r)))||cs[0]||''
+}
+function productSKU(r,shade){return r.skuByColor?.[shade]||r.sku||''}
 function copyMenu(p,i){
+ const shade=variantColor(p,i),r=p.sizes[i],code=productSKU(r,shade)
+ const variant=[sizeName(r.label),r.pocket?num(r.pocket)+tr(' cm',' см'):'',shade&&colorText(shade)].filter(Boolean).join(' · ')
+ const fields=getFields(p,i).map(([key,v],n)=>v&&key!=='SKU'?'<button class=fieldCopy data-tool="value" data-i="'+i+'" data-p="'+p.id+'" data-at="'+n+'"><small>'+esc(key)+'</small><span>'+esc(v)+'</span>'+icon('copy',14)+'</button>':'').join('')
  const at=selected===p?photo:coverFor(p,p.sizes[i])
  const item=(key,label,desc='',mark='copy')=>control(key,p,i,label,icon(mark,17)+'<span>'+esc(label)+(desc?'<small>'+esc(desc)+'</small>':'')+'</span>','copyChoice')
- showTool(tr('Copy product data','Скопировать данные'),'<div class=menuBody><div class=target><img src="'+img(p,at,true)+'" alt=""><strong>'+esc(name(p))+'</strong></div>'+
+ showTool(tr('Product data','Данные товара'),'<div class=menuBody><div class=target><img src="'+img(p,at,true)+'" alt=""><div><strong>'+esc(name(p))+'</strong><small>'+esc(variant)+'</small></div></div>'+
+ (code?control('sku',p,i,'SKU','<span>SKU</span><strong>'+esc(code)+'</strong>'+icon('copy',16),'skuRow'):'<div class="skuRow empty"><span>SKU</span><strong>—</strong></div>')+
  item('material',tr('Material only','Только материал'),mat(p))+
  item('specs',tr('All parameters','Все параметры'),sizeName(p.sizes[i].label)+' · '+dimensions(p.sizes[i].cm)+tr(' cm',' см')+' / '+dimensions(p.sizes[i].inchPair)+tr(' in',' дюйм.'))+
  item('tsv',tr('All sizes for Excel','Все размеры для Excel'),tr('Tab-separated table','Таблица с разделителями для вставки'), 'table')+
  item('json',tr('Full product as JSON','Вся карточка в JSON'),tr('Both languages, sizes, colors and photo links','Оба языка, размеры, цвета и ссылки на фото'))+
- (p.url?item('url',tr('Product link','Ссылка на товар'),'','link'):'')+
+ '<div class=dataRows>'+fields+'</div>'+(p.url?item('url',tr('Product link','Ссылка на товар'),'','link'):'')+
  (p.media[0]==='brand.png'?'':'<a class=copyChoice download="'+photoFilename(p,at)+'" href="'+img(p,at)+'">'+icon('save',18)+tr('Save original photo','Скачать оригинал фото')+'</a>')+'</div>','copyMenu')
 }
-function getFields(p,i,all=false){
+function getFields(p,i,all=false,shade=variantColor(p,i)){
  const r=p.sizes[i],fields=[],temp=document.createElement('div')
  const add=(k,v)=>fields.push([k,String(v)])
  add(tr('Product','Товар'),name(p))
+ add('SKU',productSKU(r,shade))
  add(tr('Category','Категория'),groupName(p.group))
  add(tr('Material','Материал'),mat(p))
  add(tr('Size','Размер'),sizeName(r.label))
  const cs=r.shades||p.colors
  if(cs.length){
-  const shade=selected===p&&index===i?colorName:cs.find(c=>p.colorImages[c]===coverFor(p,r))
-  if(!all&&shade)add(tr('Selected color','Выбранный цвет'),colorText(shade))
+  if(shade)add(tr('Selected color','Выбранный цвет'),colorText(shade))
   add(tr('Available colors','Доступные цвета'),cs.map(colorText).join(', '))
  }
  temp.innerHTML=measurements(p,r)
@@ -7080,11 +7419,12 @@ function getFields(p,i,all=false){
  return fields
 }
 function copyValue(type,p,i){
+ if(type==='sku')return productSKU(p.sizes[i],variantColor(p,i))
  if(type==='url')return p.url
  if(type==='material')return mat(p)
- if(type==='json')return JSON.stringify({product:p,selectedSize:i,selectedColor:p===selected?colorName:'',photo:p===selected?photo:coverFor(p,p.sizes[i])},null,2)
+ if(type==='json')return JSON.stringify({product:p,selectedSize:i,selectedColor:variantColor(p,i),sku:productSKU(p.sizes[i],variantColor(p,i)),photo:p===selected?photo:coverFor(p,p.sizes[i])},null,2)
  if(type==='tsv'){
-  const rows=p.sizes.map((r,i)=>Object.fromEntries(getFields(p,i,true)))
+  const rows=p.sizes.flatMap((r,i)=>(r.skuByColor?(r.shades||p.colors):[variantColor(p,i)]).map(shade=>Object.fromEntries(getFields(p,i,true,shade))))
   const keys=[...new Set(rows.flatMap(o=>Object.keys(o)))]
   const cell=v=>String(v??'').replace(/[\t\n\r]+/g,' ').replace(/^(\s*[=+@-])/,"'$1")
   return [keys,...rows.map(row=>keys.map(k=>row[k]))].map(row=>row.map(cell).join('\t')).join('\n')
@@ -7101,9 +7441,20 @@ async function putClipboard(value){
   t.remove()
  }
  if(success){
-  if(tool.open)tool.close()
+  if(tool.open){
+   let info=tool.querySelector('.copyStatus')
+   if(!info){info=document.createElement('small');info.className='copyStatus';info.setAttribute('role','status');tool.querySelector('.toolHead').insertBefore(info,tool.querySelector('[data-tool=cancel]'))}
+   info.textContent=tr('Copied ✓','Скопировано ✓')
+   clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>info.remove(),1600)
+   return
+  }
   showNotice(tr('Copied to clipboard','Скопировано в буфер обмена'))
  }else{
+  if(tool.open){
+   let t=tool.querySelector('#plain')
+   if(!t){t=document.createElement('textarea');t.readOnly=true;t.id='plain';tool.querySelector('.menuBody').prepend(t)}
+   t.value=value;t.focus();t.select();return
+  }
   showTool(tr('Select and copy','Выделить и скопировать'),'<div class=menuBody><p>'+tr('Clipboard access is unavailable. Press ⌘C or Ctrl+C.','Буфер обмена недоступен. Нажмите ⌘C или Ctrl+C.')+'</p><textarea id=plain readonly></textarea></div>')
   $('#plain').value=value;$('#plain').focus();$('#plain').select()
  }
@@ -7224,6 +7575,8 @@ function handleTools(e){
  else if(k==='related'){
   if(selected)trail.push({selected,index,photo,colorName,scroll:window.scrollY})
   openProduct(p,i)
+ }else if(k==='value'){
+  putClipboard(getFields(p,i)[+b.dataset.at][1])
  }else if(k==='one'){
   const row=b.closest('div'),fields=getFields(selected,index)
   putClipboard(fields.find(([key])=>key===row.querySelector('dt').textContent)?.[1]||b.innerText)
